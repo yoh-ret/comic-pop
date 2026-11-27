@@ -66,3 +66,11 @@ JSON file import/export and persistent storage on iPhone remain to be verified o
 ## Credits
 
 YohLet Studio. NovelAI and PixAI are independent services and are not affiliated with this project.
+
+## 利用条件 / Terms & Privacy
+
+- [利用条件 / Terms of Use](./TERMS.md)
+- [プライバシー / Privacy](https://yoh-ret.github.io/comic-pop/terms.html#privacy-ja)
+- [English terms and privacy](https://yoh-ret.github.io/comic-pop/terms.html#terms-en)
+
+The repository is public for viewing and forking under GitHub's terms; no general open-source redistribution license is granted.
